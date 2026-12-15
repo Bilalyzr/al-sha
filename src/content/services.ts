@@ -9,7 +9,9 @@ export interface ServiceItem {
   tag: string;
   title: string;
   shortTitle: string;
+  cardLine: string;
   summary: string;
+  introParagraphs: [string, string];
   startingRate: string;
   rateUnit: string;
   specHighlights: string[];
@@ -25,358 +27,469 @@ export const SERVICES: ServiceItem[] = [
   {
     slug: "electrical-repairs-troubleshooting",
     index: "01",
-    tag: "01 / FAULT REPAIR",
+    tag: "Fault Repair",
     title: "Electrical Repairs & Troubleshooting",
     shortTitle: "Repairs & Fault Troubleshooting",
+    cardLine:
+      "Fast, accurate fault finding for tripping MCBs, burnt plug sockets, flickering lights, and sudden power loss at home or in your shop.",
     summary:
-      "Root-cause fault tracing for frequent MCB/RCCB tripping, burnt 16A power sockets, phase loss, and earth leakage using clamp meters and continuity testers.",
+      "Accurate fault tracing and lasting repairs for tripping breakers, burnt sockets, and sudden power issues.",
+    introParagraphs: [
+      "When a breaker keeps tripping or a kitchen socket smells hot, simply resetting the switch or taping a loose wire only hides the danger. We test each line step by step with proper meters to find the real cause—whether it is a loose terminal, moisture in an outdoor box, or an overloaded circuit.",
+      "Every repair is finished cleanly using genuine branded switches, sockets, and proper copper connections so the same fault does not come back a week later.",
+    ],
     startingRate: "₹350",
-    rateUnit: "onwards (inspection waived on repair)",
+    rateUnit: "onwards (₹250 visit fee waived on repair)",
     specHighlights: [
-      "Clamp-meter & insulation fault isolation",
-      "Burnt 16A / 25A socket & switch replacement",
-      "Phase imbalance & neutral drop correction",
+      "Step-by-step fault tracing with digital meters",
+      "Safe replacement of burnt AC, geyser & kitchen sockets",
+      "Earthing and phase fault correction",
     ],
     symptomsSolved: [
-      "RCCB or ELCB tripping repeatedly during rain or when geyser/AC turns on",
-      "Burning smell or heat marks around 16A kitchen, AC, or motor sockets",
-      "Flickering LED lights or voltage drops across specific rooms",
-      "Single-phase or 3-phase main isolator failure and loose neutral links",
+      "MCB or RCCB trips repeatedly when the AC and geyser run together",
+      "Burning smell, spark, or heat marks around a 16A kitchen or geyser socket",
+      "Mild electric shock when touching a fridge, washing machine, or bathroom tap",
+      "Flickering lights or sudden voltage drop in one room or floor",
+      "Power gone in half the house due to a loose neutral or main isolator fault",
     ],
     executionChecklist: [
-      "Isolate faulty sub-circuit without shutting down unaffected rooms where possible",
-      "Measure line-to-neutral and line-to-earth voltage with calibrated multimeter",
-      "Inspect terminal lug tightness, burnt insulation, and wire gauge adequacy",
-      "Replace damaged accessories with genuine Polycab/Legrand/Havells parts",
-      "Run load test and verify 30mA RCCB trip response before handover",
+      "Listen to what happened and inspect the main DB box and affected switchboards",
+      "Test voltage, earthing, and leakage on each circuit using a multimeter and clamp meter",
+      "Explain the exact problem and confirm the repair cost with you before starting",
+      "Replace damaged sockets, wires, or breakers using genuine Polycab, Legrand, or Havells parts",
+      "Test the repaired line under load and verify the 30mA safety breaker trips properly",
     ],
     safetyStandards: [
-      "Zero-tape twisted-joint policy inside junction boxes",
-      "Proper ferrule/lug termination on 4.0 sq.mm and 6.0 sq.mm conductors",
-      "Full polarity verification on every repaired socket outlet",
+      "Never bypass a tripping RCCB safety breaker just to keep the power on",
+      "Properly trim oxidized copper and tighten every screw terminal firmly",
+      "Use correct copper wire thickness and matching breaker ratings for heavy appliances",
+      "Check socket polarity and earthing continuity before handing back",
     ],
     brandsSupported: ["Havells", "Legrand", "Schneider Electric", "Polycab", "L&T Switchgear"],
     whatsappMessage:
-      "Hi Althaf, I need Electrical Fault Troubleshooting in Salem. Issue: ",
+      "Hi Althaf, I need help with an electrical fault in Salem. Here is what is happening: ",
     faqs: [
       {
-        question: "Why does my RCCB keep tripping even when appliances are switched off?",
+        question: "Why does my main safety switch (RCCB) keep tripping even when appliances are off?",
         answer:
-          "An RCCB trips on earth leakage (typically 30mA), which often happens when moisture enters an outdoor junction box, a geyser heating element leaks current, or neutral and earth wires touch inside a damp wall conduit. We isolate each circuit to pinpoint the exact leakage path.",
+          "An RCCB trips when current leaks to earth—often from rainwater entering an outdoor gate light, dampness inside a wall box, or an aging geyser heating element. We isolate each circuit one by one to find the exact leaking line without guesswork.",
       },
       {
-        question: "Is the ₹250 inspection fee charged if I proceed with the repair?",
+        question: "How does the ₹250 inspection charge work?",
         answer:
-          "No. The ₹250 visit and diagnostic fee is 100% waived when you approve the repair or replacement work on the spot.",
+          "If you only want us to visit and diagnose the fault, the inspection fee is ₹250. If you go ahead with the repair on the spot, the ₹250 fee is 100% waived.",
       },
       {
-        question: "Can you replace just a melted 16A AC or kitchen socket safely?",
+        question: "Can you replace just one melted AC or mixer socket safely?",
         answer:
-          "Yes, and we also inspect the wire behind the socket. Simply swapping a melted socket without trimming oxidized copper or checking the MCB rating causes repeat melting.",
+          "Yes. We also inspect the wire and MCB behind that socket, because a melted socket is usually caused by a loose screw or undersized wire that needs fixing at the same time.",
+      },
+      {
+        question: "Can I buy my own replacement switch or socket?",
+        answer:
+          "Of course. We are happy to install branded switches or breakers you purchase yourself, or we can bring sealed genuine parts and share the exact bill.",
       },
     ],
   },
   {
     slug: "house-wiring-rewiring",
     index: "02",
-    tag: "02 / HOUSE WIRING",
+    tag: "House Wiring",
     title: "House Wiring & Rewiring",
     shortTitle: "House Wiring & Rewiring",
+    cardLine:
+      "Safe concealed wiring for new construction and complete rewiring for older Salem homes with proper earthing and separate AC circuits.",
     summary:
-      "New construction concealed PVC conduit wiring and safe full-home rewiring for older Salem residences with segregated lighting, power, and AC circuits.",
+      "Complete new-home concealed wiring and safe rewiring for older residences across Salem.",
+    introParagraphs: [
+      "Good house wiring is hidden behind plaster for decades, so getting wire thickness, circuit separation, and earthing right the first time protects both your family and expensive appliances. We plan separate lines for lights, general sockets, kitchens, and ACs so no single wire is ever overloaded.",
+      "For older Salem homes with brittle wiring or missing earth lines, we rewire room by room cleanly—keeping dust and disruption minimal if your family is living inside.",
+    ],
     startingRate: "₹1,800",
-    rateUnit: "per point / custom room quote",
+    rateUnit: "per point / custom room or full-home quote",
     specHighlights: [
-      "FRLS copper conductors (1.5 / 2.5 / 4.0 / 6.0 sq.mm)",
-      "Dedicated circuits for AC, geyser & kitchen loads",
-      "Color-coded phase, neutral & green earthing",
+      "Genuine FRLS fire-retardant copper wiring",
+      "Separate dedicated lines for ACs, geysers & kitchen appliances",
+      "Continuous green earthing wire to every 3-pin socket",
     ],
     symptomsSolved: [
-      "Brittle, decades-old rubber/PVC wiring with no earth conductor",
-      "Overloaded single circuit feeding lights, fridge, and AC together",
-      "New residential floor, renovation, or kitchen remodel needing concealed conduits",
-      "Loose non-modular switchboards with sparking toggles",
+      "Old, brittle wiring that heats up or cracks behind switchboards",
+      "2-pin sockets or older rooms with no green earthing wire for safety",
+      "Lights dimming whenever the water pump, fridge, or AC turns on",
+      "New house construction, first-floor extension, or modular kitchen remodel",
+      "Loose, sparking wooden or legacy switchboards needing a clean modular upgrade",
     ],
     executionChecklist: [
-      "Map room-by-room load schedule (6A lighting vs 16A/20A heavy appliance lines)",
-      "Lay heavy-gauge ISI PVC conduits with gentle bends and junction accessibility",
-      "Pull Polycab or Finolex FRLS copper wires with strict R/Y/B, Black, and Green color coding",
-      "Install modular metal boxes flush-aligned with plaster level",
-      "Conduct continuity, insulation, and polarity tests across every point",
+      "Walk through every room with you to mark switch, fan, AC, TV, and kitchen socket points",
+      "Lay heavy-gauge PVC conduits cleanly with smooth bends for easy future wire pulling",
+      "Pull genuine Polycab or Finolex FRLS copper wires with strict color coding",
+      "Mount modular metal boxes level with the plaster and fit branded switch plates",
+      "Test every single point for polarity, earthing, and insulation before handover",
     ],
     safetyStandards: [
-      "Minimum 1.5 sq.mm for lighting, 2.5 sq.mm for 16A sockets, 4.0 sq.mm for 1.5T/2T ACs",
-      "Continuous green earthing conductor to every 3-pin socket",
-      "IS/IEC compliant circuit segregation between power and lighting",
+      "Use 1.5 sq mm wire for lights/fans, 2.5 sq mm for room sockets, and 4 sq mm for ACs and geysers",
+      "Run a continuous green earthing wire to every 3-pin socket and metal appliance point",
+      "Keep lighting and heavy power circuits separate inside the distribution board",
+      "Zero twisted tape joints hidden inside walls or junction boxes",
     ],
     brandsSupported: ["Polycab", "Finolex", "Legrand", "Havells", "Schneider Electric"],
     whatsappMessage:
-      "Hi Althaf, I need a quote for House Wiring / Rewiring in Salem. Property size: ",
+      "Hi Althaf, I need a quote for house wiring / rewiring in Salem. Property details: ",
     faqs: [
       {
-        question: "How do I know if my older Salem home needs full rewiring?",
+        question: "How do I know if my older house needs full rewiring?",
         answer:
-          "Warning signs include frequent socket overheating, absence of a green earthing wire, brittle insulation cracking behind switches, or a single main fuse/MCB running the entire floor.",
+          "If your home is over 20 years old, lacks a green earth wire, has warm switchboards, or runs lights and ACs off one shared circuit, rewiring is the safest long-term fix.",
       },
       {
-        question: "Which wire gauge do you use for 1.5 Ton ACs and geysers?",
+        question: "Do you provide a material list so I can buy wires myself?",
         answer:
-          "We pull dedicated 4.0 sq.mm FRLS copper conductors protected by a 20A or 25A C-curve MCB (depending on unit load), never tapping off bedroom lighting circuits.",
+          "Yes. We give you an exact coil-by-coil and switch-plate list for Polycab, Finolex, or Legrand so you can buy directly from your preferred Salem dealer with zero guesswork.",
       },
       {
-        question: "Do you supply materials or work with owner-supplied materials?",
+        question: "How long does rewiring a 2BHK or 3BHK home take?",
         answer:
-          "Both options are available. If you buy your own Polycab/Finolex coils and modular plates, we provide a clear bill of quantities so you only buy genuine lengths and correct ratings.",
+          "A standard 2BHK rewiring typically takes 3 to 4 days, and a 3BHK takes 4 to 6 days depending on wall chasing and modular switch count.",
+      },
+      {
+        question: "Is your wiring work covered by a warranty?",
+        answer:
+          "Yes. All wiring terminations and switchboard installations carry our 60-day written workmanship warranty, alongside the manufacturer warranty on branded cables and switches.",
       },
     ],
   },
   {
     slug: "db-panel-upgrades",
     index: "03",
-    tag: "03 / DB PANELS",
+    tag: "DB & Panels",
     title: "DB & Panel Upgrades",
     shortTitle: "DB & Panel Upgrades",
+    cardLine:
+      "Neatly dressed MCB, RCCB, and surge-protected distribution boards with balanced 3-phase loads and clear room labels.",
     summary:
-      "Neatly dressed double-door MCB/RCCB/RCBO distribution boards with 3-phase load balancing, surge protection devices (SPD), and printed circuit directories.",
+      "Safe, neatly organized distribution boards with shock protection, surge safety, and clear labeling.",
+    introParagraphs: [
+      "Your distribution board (DB box) is the control center of your home's electrical safety. Many older Salem homes still rely on exposed porcelain fuse carriers or messy breaker boxes where wires are crammed together without a 30mA RCCB shock-protection switch.",
+      "We replace cluttered panels with clean double-door metal enclosures from Schneider, Legrand, or Havells—neatly dressing every wire, balancing 3-phase loads, and labeling every switch so anyone in your family knows which breaker controls which room.",
+    ],
     startingRate: "₹2,400",
-    rateUnit: "labour onwards (8-way to 3-phase TPN)",
+    rateUnit: "labour onwards (single-phase & 3-phase TPN)",
     specHighlights: [
       "30mA RCCB / RCBO shock & earth-leakage protection",
-      "3-phase TPN load balancing & neutral busbar dressing",
-      "Type-2 Surge Protection Device (SPD) & printed labels",
+      "Even 3-phase load balancing across R, Y, and B phases",
+      "Printed room-by-room circuit labels inside the door",
     ],
     symptomsSolved: [
-      "Tangled, unlabeled main board with bypassed fuses or overheating busbars",
-      "Single-phase or 3-phase home lacking 30mA RCCB human-safety trip protection",
-      "Unbalanced 3-phase load causing frequent TANGEDCO phase fuse blowouts",
-      "Voltage spikes damaging inverter boards, TVs, and AC PCBs",
+      "Tangled, unlabeled main board with loose wires or burnt fuse carriers",
+      "No 30mA RCCB protection against electric shock and earth-leakage fires",
+      "One phase overloading and blowing the main TANGEDCO fuse repeatedly",
+      "Voltage spikes damaging TVs, refrigerators, or inverter AC boards",
+      "Panel door missing or breakers heating up during peak summer afternoons",
     ],
     executionChecklist: [
-      "Audit existing connected load and split circuits evenly across R, Y, and B phases",
-      "Mount double-door IP43 metal DB enclosure flush or surface-aligned",
-      "Install Isolator/MCCB, 30mA RCCB (or per-circuit RCBOs), SPD, and C-curve MCBs",
-      "Dress all incoming/outgoing conductors with cable ties and insulated copper busbars",
-      "Test 30mA RCCB trip time, torque every terminal, and affix laminated circuit directory",
+      "Check your connected appliances and measure current across each phase",
+      "Mount a clean double-door metal DB box flush or neatly on the wall",
+      "Install main isolator, 30mA RCCB (or RCBOs), surge protector (SPD), and right-sized MCBs",
+      "Route and tie all neutral, earth, and phase wires neatly onto separate busbars",
+      "Test RCCB trip response, tighten all terminals, and stick a clear circuit directory",
     ],
     safetyStandards: [
-      "30mA RCCB mandatory on residential outgoing circuits",
-      "Separate neutral & earth brass busbars with zero shared loose strands",
-      "Clear circuit numbering matching room switches",
+      "Include 30mA RCCB shock protection on all residential circuits",
+      "Keep neutral and earth busbars completely separate and neatly terminated",
+      "Match each MCB rating strictly to the thickness of the wire it protects",
+      "Balance single-phase rooms evenly on 3-phase connections",
     ],
     brandsSupported: ["Schneider Electric", "Legrand", "L&T Switchgear", "Havells"],
     whatsappMessage:
-      "Hi Althaf, I want to upgrade my Distribution Board (DB Panel) in Salem. ",
+      "Hi Althaf, I want to upgrade my DB distribution box in Salem. Sending a photo here: ",
     faqs: [
       {
-        question: "What is the difference between an MCB and an RCCB/RCBO?",
+        question: "What is the difference between an MCB and an RCCB?",
         answer:
-          "An MCB protects wires from overload and short circuits, while a 30mA RCCB protects people from electric shock and earth leakage fires. An RCBO combines both in one module per circuit.",
+          "An MCB protects your wires when there is a short circuit or too much load. A 30mA RCCB protects people—it cuts power in milliseconds if electricity leaks through water, a faulty appliance, or human touch.",
       },
       {
-        question: "Should I install a Surge Protection Device (SPD) in Salem?",
+        question: "Do I really need a Surge Protection Device (SPD) in Salem?",
         answer:
-          "Yes, especially in areas with overhead TANGEDCO lines or frequent summer/monsoon switching surges. A Type-2 SPD diverts transient spikes safely to earth before they burn expensive inverter or AC boards.",
+          "If your area has overhead power lines or frequent summer/monsoon voltage spikes, a Type-2 SPD helps protect expensive inverter ACs, smart TVs, and fridges from sudden surges.",
       },
       {
-        question: "How long does a full DB panel replacement take?",
+        question: "How long will the power be off during a DB upgrade?",
         answer:
-          "A standard single-phase 8-way or 12-way DB upgrade takes 3 to 4 hours. A 3-phase TPN board with phase balancing and circuit tracing typically takes 5 to 7 hours.",
+          "For a standard single-phase DB replacement, power is off for about 3 to 4 hours. A larger 3-phase TPN panel upgrade usually takes 5 to 7 hours.",
+      },
+      {
+        question: "Will every breaker be labeled clearly afterward?",
+        answer:
+          "Yes. We trace every circuit and place a neat printed label strip inside the DB door so you never have to guess which switch belongs to the kitchen, AC, or motor.",
       },
     ],
   },
   {
     slug: "inverter-ups-generator-wiring",
     index: "04",
-    tag: "04 / BACKUP POWER",
+    tag: "Backup Power",
     title: "Inverter, UPS & Generator Wiring",
     shortTitle: "Inverter, UPS & Generator",
+    cardLine:
+      "Clean home inverter and generator changeover wiring that powers essential lights and fans safely without overloading.",
     summary:
-      "Clean single-wire or dedicated inverter backup wiring, tubular battery setup, and manual/automatic changeover switches with zero back-feed hazard.",
+      "Safe inverter, UPS, and changeover wiring with dedicated backup circuits and zero back-feed risk.",
+    introParagraphs: [
+      "An inverter setup should keep your lights, ceiling fans, and Wi-Fi running smoothly during a power cut without tripping every time someone turns on a kitchen plug. Poorly wired inverters often accidentally feed heavy appliances like geysers or fridges, draining the battery fast or tripping on overload.",
+      "We wire a clean, dedicated inverter line to the exact points you want backed up, and install proper changeover switches for generators so power never feeds back into the outside utility line.",
+    ],
     startingRate: "₹1,200",
-    rateUnit: "onwards (setup & circuit integration)",
+    rateUnit: "onwards (inverter setup & circuit separation)",
     specHighlights: [
-      "Zero back-feed isolator & changeover wiring",
-      "Selective backup circuit segregation (lights/fans/Wi-Fi)",
-      "Heavy-duty 2.5/4.0 sq.mm inverter output line",
+      "Clean separation of backup lights/fans from heavy AC & geyser loads",
+      "Safe manual or automatic generator changeover switches",
+      "Neat battery lead routing with proper ventilation",
     ],
     symptomsSolved: [
-      "Inverter tripping on overload because geyser or AC was left on backup",
-      "Humming fans or flickering lights during power changeover",
-      "Unsafe double-male plug cords used to back-feed house wiring",
-      "New home or office needing clean 1-phase/3-phase generator changeover",
+      "Inverter beeping or tripping on overload as soon as the power goes out",
+      "Fridge, geyser, or iron box accidentally running on inverter backup",
+      "Flickering lights or humming ceiling fans during power changeover",
+      "Unsafe double-pin plug cords used to back-feed house wiring",
+      "New inverter/battery unit or shop generator needing clean DB integration",
     ],
     executionChecklist: [
-      "Identify essential backup loads (ceiling fans, LED lights, router, study sockets)",
-      "Run dedicated inverter phase conductor to selected switchboards",
-      "Ensure complete isolation of high-draw appliances (AC, geyser, motor)",
-      "Install rotary or modular changeover switch with proper earthing",
-      "Simulate TANGEDCO mains cut to verify seamless backup transition",
+      "Decide with you which rooms, lights, fans, and Wi-Fi points should stay on backup",
+      "Route a dedicated inverter phase wire cleanly through existing conduits where possible",
+      "Disconnect heavy appliances (AC, geyser, borewell motor) from the backup line",
+      "Connect the inverter or changeover switch with proper earthing and secure terminals",
+      "Switch off mains power to test a smooth, flicker-free changeover",
     ],
     safetyStandards: [
-      "Strict single-line neutral reference to prevent floating voltage",
-      "No back-feed into TANGEDCO meter/pole during outages",
-      "Proper ventilation & terminal anti-corrosion dressing on battery leads",
+      "Zero back-feed into the TANGEDCO meter or street line during outages",
+      "Proper neutral referencing to prevent mild shock or floating voltage on backup",
+      "Clean battery terminal tightening to prevent corrosion and heat",
+      "Clear marking on switchboards showing which sockets are on inverter backup",
     ],
     brandsSupported: ["Polycab", "Finolex", "Havells", "Schneider Electric", "L&T Switchgear"],
     whatsappMessage:
-      "Hi Althaf, I need Inverter / UPS / Changeover wiring in Salem. ",
+      "Hi Althaf, I need inverter / UPS / changeover wiring in Salem. Details: ",
     faqs: [
       {
-        question: "Why does my inverter trip immediately when the power goes out?",
+        question: "Why does my inverter trip immediately when TANGEDCO power goes off?",
         answer:
-          "Usually a heavy appliance like a fridge, iron box, or geyser is accidentally wired onto the inverter line, or the battery terminals are loose/sulfated. We segregate heavy loads out of the backup circuit.",
+          "Usually a heavy appliance like a fridge, geyser, or water pump was accidentally left on the inverter line, or the battery connections have corroded. We separate heavy loads so only essential points run on backup.",
       },
       {
-        question: "Can you wire an inverter without breaking walls?",
+        question: "Can you wire an inverter in an already-finished house without breaking walls?",
         answer:
-          "In most modular homes, we can route the dedicated inverter phase line cleanly through existing concealed conduits from the DB to your switchboards.",
+          "Yes, in most modern homes we pull the dedicated inverter wire neatly through the existing concealed PVC pipes from your DB box to your room switchboards.",
+      },
+      {
+        question: "Do you supply inverters and batteries too?",
+        answer:
+          "We focus on safe wiring, changeover installation, and setup—you can buy any inverter brand (Luminous, Microtek, Exide, Amaron) and we will wire it properly.",
+      },
+      {
+        question: "How long does standard inverter wiring take?",
+        answer:
+          "Most single-floor home inverter setups are completed and tested within 2 to 3 hours.",
       },
     ],
   },
   {
     slug: "ev-charger-installation",
     index: "05",
-    tag: "05 / EV CHARGING",
+    tag: "EV Charging",
     title: "EV Charger Installation",
     shortTitle: "EV Charger Installation",
+    cardLine:
+      "Dedicated 16A scooter sockets and 7.4kW car wall-box lines installed from your main panel with tested earthing.",
     summary:
-      "Dedicated 16A scooter sockets and 3.3kW / 7.4kW wall-box EV car charger lines from your meter/DB with independent earthing and Type-A/RCBO protection.",
+      "Safe, dedicated EV charging points for electric scooters and cars with tested home earthing.",
+    introParagraphs: [
+      "Electric vehicles pull steady high power for 4 to 8 hours overnight, which is why ordinary extension cords or porch light sockets quickly overheat and melt. Most EV chargers also refuse to start if your home earthing is weak.",
+      "We run a continuous, joint-free copper cable straight from your main DB or meter board to your parking spot, add a dedicated RCBO safety breaker, and verify your earthing voltage so your Ather, Ola, Tata, or MG charger works reliably every night.",
+    ],
     startingRate: "₹2,200",
     rateUnit: "onwards (16A point) / custom 7.4kW cable run",
     specHighlights: [
-      "Dedicated 4.0 / 6.0 sq.mm armoured or FRLS cable run",
-      "Independent chemical/copper earthing verification",
-      "30mA RCBO / Type-A protection & IP65 outdoor box",
+      "Continuous joint-free copper cable from main DB to parking bay",
+      "Weatherproof IP65 outdoor socket or wall-box mounting",
+      "Earthing voltage tested (< 2V) for charger safety compliance",
     ],
     symptomsSolved: [
-      "EV car or scooter charger throwing 'Earthing Fault' error and refusing to charge",
-      "Extension cord overheating during overnight EV charging",
-      "Parking pillar or porch needing weatherproof IP65 16A or 7.4kW wall-box setup",
-      "Sanctioned load check before installing a 7.4kW AC fast charger",
+      "EV car or scooter charger blinking red with an 'Earthing Fault' error",
+      "Extension cord or plug top heating up during overnight charging",
+      "Covered porch or apartment stilt parking needing a lockable IP65 16A box",
+      "New 3.3kW or 7.4kW home EV charger needing a dedicated heavy line",
+      "Uncertainty whether your current home connection can handle a 7.4kW charger",
     ],
     executionChecklist: [
-      "Verify TANGEDCO meter/DB spare capacity and earthing voltage (< 2V Neutral-to-Earth)",
-      "Route dedicated 4.0 sq.mm (3.3kW) or 6.0 sq.mm (7.4kW) cable from main DB to parking bay",
-      "Install dedicated 32A/40A MCB + 30mA RCBO or Type-A RCCB protection",
-      "Mount IP65 weatherproof socket or OEM wall-box charger with heavy-duty lugs",
-      "Test live vehicle charging draw and thermal stability at terminals",
+      "Inspect your main meter/DB spare capacity and measure Neutral-to-Earth voltage",
+      "Run a continuous 4 sq mm (scooter/3.3kW) or 6 sq mm (7.4kW) cable to the parking bay",
+      "Install a dedicated MCB and 30mA RCBO protection switch for the charger line",
+      "Mount the weatherproof socket box or OEM wall-box charger securely on the wall/pillar",
+      "Plug in and test live vehicle charging and terminal temperature before leaving",
     ],
     safetyStandards: [
-      "Independent earth continuity verified (< 2V N-E) for OEM EVSE compliance",
-      "Zero joints along the main EV charging cable run",
-      "Weatherproof IP65 enclosure for open-air or semi-covered parking",
+      "Zero cable joints anywhere along the run from the DB to the parking spot",
+      "Verify Neutral-to-Earth voltage is safe (< 2V) so EVSE self-tests pass",
+      "Use weatherproof IP65 enclosures for open or semi-covered parking areas",
+      "Size breaker and copper cable strictly for continuous overnight load",
     ],
     brandsSupported: ["Polycab", "Finolex", "Schneider Electric", "Legrand", "L&T Switchgear"],
     whatsappMessage:
-      "Hi Althaf, I need an EV Charger installation quote in Salem. Vehicle/Charger type: ",
+      "Hi Althaf, I need an EV charger installation quote in Salem. Vehicle/Charger model: ",
     faqs: [
       {
         question: "Why does my Ather, Ola, or Tata EV charger show an Earthing Error?",
         answer:
-          "Modern EV chargers check Neutral-to-Earth voltage before starting. If your home earthing is weak, disconnected, or exceeding 2–3V, the charger blocks power. We test and restore proper earthing.",
+          "EV chargers automatically check your home earthing before turning on power. If the earth wire is missing, loose, or showing more than 2–3 volts between neutral and earth, the charger blocks charging. We test and fix the earthing.",
       },
       {
-        question: "What cable size is required for a 7.4kW home EV charger?",
+        question: "Can I just plug my EV charger into an existing 16A parking socket?",
         answer:
-          "A 7.4kW single-phase charger draws ~32A continuously for hours. We use a continuous 6.0 sq.mm (or 10 sq.mm for long runs over 25m) copper conductor with a 40A RCBO/MCB.",
+          "Only if that socket has a dedicated wire from the DB and proper earthing. Many porch sockets share thin lighting wires that overheat during 6-hour overnight charging.",
+      },
+      {
+        question: "What wire thickness do you use for a 7.4kW car charger?",
+        answer:
+          "A 7.4kW charger draws around 32A continuously, so we run a dedicated 6 sq mm copper cable (or 10 sq mm for longer distances over 25 meters) with a 40A RCBO.",
+      },
+      {
+        question: "Can you install a lockable box in apartment stilt parking?",
+        answer:
+          "Yes. We install neat weatherproof lockable IP65 enclosures with clean PVC conduit routing from your apartment meter.",
       },
     ],
   },
   {
     slug: "lighting-appliance-points",
     index: "06",
-    tag: "06 / LIGHTING & APPLIANCES",
+    tag: "Lighting & Points",
     title: "Lighting & Appliance Points",
     shortTitle: "Lighting & Appliance Points",
+    cardLine:
+      "Neat installation of false-ceiling LEDs, BLDC fans, 20A/25A AC power points, geysers, and outdoor lights.",
     summary:
-      "Precision installation of false-ceiling LED profiles, BLDC ceiling fans, 20A/25A AC & geyser power points, chimney exhausts, and outdoor security lighting.",
+      "Clean installation of indoor/outdoor lighting, ceiling fans, AC power points, and geyser switches.",
+    introParagraphs: [
+      "Adding a new split AC, instant water heater, or kitchen chimney requires more than just screwing a plug onto the wall—heavy appliances need dedicated double-pole switches and properly sized wiring so they do not trip or scorch your modular plates.",
+      "We also handle false-ceiling LED profiles, COB spotlights, BLDC ceiling fans, and weatherproof outdoor gate or terrace lights with clean, level alignment.",
+    ],
     startingRate: "₹450",
-    rateUnit: "onwards per fixture / heavy point",
+    rateUnit: "onwards per fixture / heavy appliance point",
     specHighlights: [
-      "False-ceiling COB, cove & LED profile driver wiring",
-      "20A / 25A metal-clad AC & geyser starter points",
-      "BLDC fan, exhaust & stabilizer mounting",
+      "20A / 25A metal-clad or modular AC & geyser power points",
+      "False-ceiling COB lights, cove strips & LED driver placement",
+      "BLDC fan, exhaust & outdoor security light mounting",
     ],
     symptomsSolved: [
-      "Flickering false-ceiling strip lights due to poorly ventilated LED drivers",
-      "New 1.5T/2T split AC or instant geyser needing a safe 20A/25A DP switch point",
-      "Unbalanced ceiling fans wobbling or humming on old regulators",
-      "Dark driveway, gate, or terrace needing weatherproof timer/sensor lighting",
+      "New 1.5 Ton or 2 Ton split AC needing a safe 25A starter or socket point",
+      "Bathroom geyser switch melting or sparking when switched on",
+      "False-ceiling LED strip lights flickering due to overheated drivers",
+      "Wobbling ceiling fans or humming old-style fan regulators",
+      "Dark gate, driveway, or terrace needing neat weatherproof lighting",
     ],
     executionChecklist: [
-      "Verify ceiling cutout alignment and driver accessibility for maintenance",
-      "Install dedicated 20A/25A DP switch or industrial socket for ACs and geysers",
-      "Use proper wall anchors and safety wire for heavy chandeliers or BLDC fans",
-      "Seal outdoor light junctions against Salem monsoon moisture",
-      "Verify balanced load and clean switch-plate alignment",
+      "Confirm exact mounting height and switch location with you before drilling",
+      "Use proper wall plugs and safety hooks for ceiling fans and heavy fixtures",
+      "Place LED strip drivers near accessible ceiling cutouts for easy future servicing",
+      "Install dedicated double-pole switches for geysers and outdoor water pumps",
+      "Test every switch, dimmer, and appliance point cleanly before wrap-up",
     ],
     safetyStandards: [
-      "Double-pole isolation for geysers and outdoor water-pump circuits",
-      "Accessible placement of LED SMPS drivers above false ceilings",
-      "Correct ampere rating matching appliance nameplate",
+      "Use double-pole isolation on wet-area appliances like geysers and pumps",
+      "Avoid sealing LED drivers inside hot, unventilated gypsum pockets",
+      "Seal outdoor light connections against Salem monsoon rain",
+      "Match plug and switch ratings to each appliance's power draw",
     ],
     brandsSupported: ["Havells", "Legrand", "Polycab", "Schneider Electric"],
     whatsappMessage:
-      "Hi Althaf, I need Lighting / AC / Geyser point installation in Salem. ",
+      "Hi Althaf, I need lighting / fan / AC / geyser point work in Salem. Details: ",
     faqs: [
       {
-        question: "Why do false-ceiling LED strip drivers fail quickly?",
+        question: "Why do false-ceiling LED strip lights start flickering after a few months?",
         answer:
-          "Cheap drivers trapped in sealed gypsum pockets overheat. We mount quality drivers near accessible COB cutouts with clean 230V/12V/24V terminations.",
+          "Usually the LED driver (power supply) was either undersized or trapped in a sealed ceiling cavity where heat could not escape. We size drivers properly and place them where they stay cool and accessible.",
       },
       {
-        question: "Can you install a 25A AC point with a metal-clad socket and MCB?",
+        question: "Do you install AC starter boxes for 1.5 Ton and 2 Ton inverter ACs?",
         answer:
-          "Yes. For 1.5 Ton and 2 Ton inverter ACs, we recommend a 25A metal-clad or modular DP starter unit fed by a dedicated 4.0 sq.mm line.",
+          "Yes. We install 20A/25A modular DP switches or metal-clad AC starter units, and check that the wire feeding it is thick enough (4 sq mm) for continuous summer use.",
+      },
+      {
+        question: "Can you replace old noisy fan regulators with stepped modular ones?",
+        answer:
+          "Yes, we swap old humming regulators for smooth stepped modular regulators that also work properly with modern BLDC ceiling fans.",
+      },
+      {
+        question: "Is there a minimum charge for installing just 1 or 2 fans or lights?",
+        answer:
+          "Small fixture visits start at ₹350–₹450 depending on the item, with the ₹250 inspection fee waived once work proceeds.",
       },
     ],
   },
   {
     slug: "commercial-electrical-amc",
     index: "07",
-    tag: "07 / COMMERCIAL AMC",
+    tag: "Commercial & AMC",
     title: "Commercial Electrical & AMC",
     shortTitle: "Commercial Electrical & AMC",
+    cardLine:
+      "3-phase panel balancing, showroom lighting, office UPS lines, and preventative upkeep for Salem shops, clinics, and workshops.",
     summary:
-      "3-phase panel balancing, showroom/clinic lighting, office UPS distribution, and preventative Annual Maintenance Contracts (AMC) for Salem businesses.",
+      "Reliable 3-phase electrical work and scheduled preventative maintenance for Salem businesses.",
+    introParagraphs: [
+      "For a clinic, retail showroom, or wholesale shop in Salem, a sudden phase failure or overheating main switch during business hours costs both customers and equipment. Many commercial shops grow over time by adding extra ACs, billing PCs, and display lights without rebalancing their 3-phase panel.",
+      "We balance your R-Y-B phase loads, service main MCCB panels, set up timer-controlled signage lighting, and offer scheduled maintenance checks—including Sunday or after-hours work so your business never has to close.",
+    ],
     startingRate: "₹3,500",
-    rateUnit: "onwards (commercial visit / AMC quote)",
+    rateUnit: "onwards (commercial visit / AMC plan)",
     specHighlights: [
-      "3-phase load balancing & MCCB/TPN panel servicing",
-      "Clinics, retail showrooms, offices & textile units",
-      "Scheduled thermal/torque checks & priority fault response",
+      "3-phase R-Y-B load balancing & MCCB panel servicing",
+      "Showroom display lighting & automatic signage timers",
+      "After-hours / Sunday work to avoid business downtime",
     ],
     symptomsSolved: [
-      "Commercial shop or clinic losing a phase during peak customer hours",
-      "Overheating 3-phase main panel lugs in textile or small industrial units",
-      "Showroom track lighting & signage requiring clean timer/contactor control",
-      "Businesses needing predictable quarterly preventative checks under one specialist",
+      "One phase dropping or main fuse blowing during busy evening hours",
+      "Main commercial switchboard running hot or humming under AC load",
+      "Billing counter UPS rebooting when heavy shop equipment starts",
+      "Showroom display or signboard lights needing automated timer control",
+      "Clinics, offices, and godowns wanting one reliable specialist on call",
     ],
     executionChecklist: [
-      "Measure R-Y-B phase currents with clamp meter during peak operating load",
-      "Rebalance single-phase branch loads across all three phases",
-      "Inspect main MCCB, busbar joints, and capacitor/starter contactors",
-      "Label all commercial sub-DB circuits for fast staff identification",
-      "Deliver written inspection & safety test log after each AMC visit",
+      "Measure current on all three phases during normal operating load",
+      "Shift unbalanced branch circuits so all three phases share load evenly",
+      "Inspect and tighten main MCCB, busbar joints, and starter contactors",
+      "Label all commercial sub-DB circuits clearly for your staff",
+      "Provide a clear written summary of readings and any parts replaced",
     ],
     safetyStandards: [
-      "Lockout/tagout discipline during panel servicing",
-      "Torque verification on high-ampere MCCB and busbar terminals",
-      "30mA/100mA RCCB protection on staff & customer-facing outlets",
+      "Follow strict power-off lockout discipline during panel servicing",
+      "Verify high-ampere cable lugs and busbar bolts are properly tightened",
+      "Ensure 30mA/100mA RCCB protection on staff and customer-facing sockets",
+      "Separate sensitive billing/clinic UPS lines from heavy motor circuits",
     ],
     brandsSupported: ["L&T Switchgear", "Schneider Electric", "Legrand", "Havells", "Polycab"],
     whatsappMessage:
-      "Hi Althaf, I want to discuss Commercial Electrical work / AMC in Salem. Business type: ",
+      "Hi Althaf, I want to discuss commercial electrical work / AMC in Salem. Business type: ",
     faqs: [
       {
-        question: "Do you handle after-hours electrical work for clinics and retail shops?",
+        question: "Can you do panel upgrades on a Sunday or after closing hours?",
         answer:
-          "Yes. For commercial showrooms, clinics, and offices in Fairlands, Five Roads, and Shevapet, we can schedule panel upgrades after closing hours to avoid business downtime.",
+          "Yes. For shops, clinics, and offices in Fairlands, Five Roads, and Shevapet, we schedule main panel shutdowns after hours or on Sundays so your daily operations are unaffected.",
       },
       {
-        question: "What is included in a Commercial Electrical AMC?",
+        question: "What is included in an Annual Maintenance Contract (AMC)?",
         answer:
-          "Scheduled quarterly DB torque & thermal checks, phase load balancing, RCCB trip testing, signage/lighting upkeep, and priority same-day fault response.",
+          "Quarterly inspection of your main and sub-DB panels, terminal tightening, phase load balancing, RCCB safety testing, lighting upkeep, and priority same-day fault support.",
+      },
+      {
+        question: "Do you work on textile workshops and wholesale godowns?",
+        answer:
+          "Yes, we handle 3-phase motor starters, high-bay LED godown lighting, and main distribution panels across Shevapet, Arisipalayam, and surrounding industrial belts.",
+      },
+      {
+        question: "How is commercial pricing calculated?",
+        answer:
+          "After a quick site walk-through, we provide a clear written quote for one-time panel/wiring work or a simple quarterly/annual AMC fee.",
       },
     ],
   },

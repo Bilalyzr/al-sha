@@ -5,7 +5,6 @@ export interface CustomerReview {
   serviceTag: string;
   rating: 5;
   quote: string;
-  dateLabel: string;
 }
 
 export const REVIEWS: CustomerReview[] = [
@@ -16,8 +15,7 @@ export const REVIEWS: CustomerReview[] = [
     serviceTag: "DB Panel Upgrade",
     rating: 5,
     quote:
-      "Althaf replaced our old tangled fuse board with a Schneider double-door DB and 30mA RCCB. Every room circuit is now neatly labeled and our frequent tripping stopped completely.",
-    dateLabel: "Verified Salem Homeowner",
+      "Althaf replaced our messy old fuse board with a clean Schneider DB box and 30mA RCCB. Every room switch is now clearly labeled, and our frequent breaker tripping stopped completely.",
   },
   {
     id: "rev-fairlands",
@@ -26,17 +24,15 @@ export const REVIEWS: CustomerReview[] = [
     serviceTag: "EV Charger & Earthing",
     rating: 5,
     quote:
-      "Our 7.4kW EV charger kept showing an earthing fault. Althaf traced the neutral-earth issue within 20 minutes, ran a clean 6 sq.mm dedicated line, and tested the voltage in front of us.",
-    dateLabel: "Verified Salem Homeowner",
+      "Our new 7.4kW EV charger kept showing an earthing fault and would not start. Althaf traced the problem within 20 minutes, ran a clean dedicated line from the main board, and tested everything in front of us.",
   },
   {
     id: "rev-meyyanur",
     author: "Senthil Kumar",
     locality: "Meyyanur & Five Roads",
-    serviceTag: "Commercial 3-Phase",
+    serviceTag: "Inverter & 3-Phase",
     rating: 5,
     quote:
-      "No middlemen or random helpers. Direct coordination with Althaf saved our showroom from evening phase drops. Clean L&T MCCB work completed on a Sunday without interrupting business.",
-    dateLabel: "Verified Commercial Client",
+      "Our inverter used to trip whenever the power went out because heavy plugs were mixed into the backup line. Althaf separated the circuits neatly and also balanced our shop's 3-phase load on a Sunday.",
   },
 ];

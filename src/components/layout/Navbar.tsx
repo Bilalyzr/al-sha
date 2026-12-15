@@ -5,6 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ChevronDown, Menu, X, ArrowUpRight } from "lucide-react";
 import { BrandMark } from "./BrandMark";
+import { ScrollProgress } from "./ScrollProgress";
 
 const SERVICE_LINKS = [
   { code: "01", label: "Repairs & Troubleshooting", href: "/services/electrical-repairs-troubleshooting" },
@@ -223,6 +224,7 @@ export function Navbar() {
           </div>
         </div>
       )}
+      <ScrollProgress />
     </header>
   );
 }

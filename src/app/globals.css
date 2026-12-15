@@ -43,6 +43,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 88px;
 }
 
 body {
@@ -82,7 +83,6 @@ h4,
   font-variant-numeric: tabular-nums;
 }
 
-/* Architectural hairline engineering grids */
 .blueprint-grid-stone {
   background-image:
     linear-gradient(to right, rgba(11, 19, 32, 0.045) 1px, transparent 1px),
@@ -98,9 +98,36 @@ h4,
 }
 
 .mechanical-transition {
-  transition-property: color, background-color, border-color, transform, opacity;
-  transition-duration: 200ms;
+  transition-property: color, background-color, border-color, transform, opacity, box-shadow;
+  transition-duration: 240ms;
   transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes fadeUpIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-hero-1 {
+  animation: fadeUpIn 520ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-hero-2 {
+  animation: fadeUpIn 560ms cubic-bezier(0.22, 1, 0.36, 1) 80ms both;
+}
+
+.animate-hero-3 {
+  animation: fadeUpIn 600ms cubic-bezier(0.22, 1, 0.36, 1) 160ms both;
+}
+
+.animate-hero-media {
+  animation: fadeUpIn 640ms cubic-bezier(0.22, 1, 0.36, 1) 120ms both;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -108,7 +135,11 @@ h4,
     scroll-behavior: auto;
   }
   .mechanical-transition,
-  .animate-ping {
+  .animate-ping,
+  .animate-hero-1,
+  .animate-hero-2,
+  .animate-hero-3,
+  .animate-hero-media {
     transition-duration: 0.01ms !important;
     animation: none !important;
   }

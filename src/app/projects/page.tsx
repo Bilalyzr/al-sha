@@ -10,22 +10,16 @@ export const metadata: Metadata = {
 export default function ProjectsPage() {
   return (
     <div className="bg-[#F4F3EF]">
-      <section className="bg-[#07111E] blueprint-grid-navy text-white border-b border-white/12 py-14 lg:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-4">
-          <span className="font-mono-tech text-xs uppercase tracking-[0.18em] text-[#F2B705]">
-            VERIFIED WORKMANSHIP // SALEM – {BUSINESS.address.postalCode}
-          </span>
-          <h1 className="font-display heading-section text-white max-w-3xl">
-            Before &amp; After Electrical Case Studies
-          </h1>
-          <p className="text-slate-300 max-w-2xl text-sm sm:text-base leading-relaxed">
-            Drag each interactive slider to inspect hazardous legacy panels upgraded into clean,
-            labeled, safety-tested distribution boards across Salem.
+      <section className="bg-[#07111E] blueprint-grid-navy text-white border-b border-white/12 py-16 lg:py-20">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-3">
+          <h1 className="font-display heading-section text-white">Our Work</h1>
+          <p className="text-slate-300 max-w-[50ch] text-base leading-relaxed">
+            Before-and-after electrical upgrades completed across Salem.
           </p>
         </div>
       </section>
 
-      <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14 lg:py-20">
+      <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
         <ProjectsGallery />
       </section>
     </div>

@@ -248,14 +248,10 @@ export function QuoteForm({
       noValidate
       className="bg-white border border-[#07111E] rounded-[2px] overflow-hidden"
     >
-      {/* Dark Architectural Dispatch Header Strip */}
-      <div className="bg-[#07111E] px-5 py-3.5 flex items-center justify-between gap-3 border-b border-white/12">
-        <span className="font-mono-tech text-[11px] font-medium tracking-[0.14em] uppercase text-white truncate">
+      {/* Clean Header Strip */}
+      <div className="bg-[#07111E] px-5 py-3.5 border-b border-white/12">
+        <span className="font-display text-sm font-bold text-white">
           {heading}
-        </span>
-        <span className="inline-flex items-center gap-1.5 px-2 py-0.5 bg-[#15803D]/20 border border-[#15803D] text-emerald-300 font-mono-tech text-[10px] rounded-[2px] shrink-0">
-          <span className="h-1.5 w-1.5 rounded-full bg-[#15803D]" aria-hidden="true" />
-          FAST SLA
         </span>
       </div>
 
@@ -290,9 +286,9 @@ export function QuoteForm({
           <div>
             <label
               htmlFor={`name-${mode}`}
-              className="block font-mono-tech text-[11px] uppercase tracking-wider text-[#0B1320] mb-1.5"
+              className="block text-xs font-semibold text-[#0B1320] mb-1.5"
             >
-              01 / Your Name *
+              Your Name *
             </label>
             <input
               id={`name-${mode}`}
@@ -309,9 +305,9 @@ export function QuoteForm({
           <div>
             <label
               htmlFor={`phone-${mode}`}
-              className="block font-mono-tech text-[11px] uppercase tracking-wider text-[#0B1320] mb-1.5"
+              className="block text-xs font-semibold text-[#0B1320] mb-1.5"
             >
-              02 / 10-Digit Mobile *
+              10-Digit Mobile *
             </label>
             <input
               id={`phone-${mode}`}
@@ -330,9 +326,9 @@ export function QuoteForm({
             <div>
               <label
                 htmlFor={`area-${mode}`}
-                className="block font-mono-tech text-[11px] uppercase tracking-wider text-[#0B1320] mb-1.5"
+                className="block text-xs font-semibold text-[#0B1320] mb-1.5"
               >
-                03 / Salem Locality *
+                Salem Area *
               </label>
               <select
                 id={`area-${mode}`}
@@ -353,9 +349,9 @@ export function QuoteForm({
             <div>
               <label
                 htmlFor={`service-${mode}`}
-                className="block font-mono-tech text-[11px] uppercase tracking-wider text-[#0B1320] mb-1.5"
+                className="block text-xs font-semibold text-[#0B1320] mb-1.5"
               >
-                04 / Work Scope *
+                Service Needed *
               </label>
               <select
                 id={`service-${mode}`}
@@ -379,9 +375,9 @@ export function QuoteForm({
               <div>
                 <label
                   htmlFor="details-full"
-                  className="block font-mono-tech text-[11px] uppercase tracking-wider text-[#0B1320] mb-1.5"
+                  className="block text-xs font-semibold text-[#0B1320] mb-1.5"
                 >
-                  05 / Symptom or Scope Notes (Optional)
+                  Notes (Optional)
                 </label>
                 <textarea
                   id="details-full"
@@ -396,8 +392,8 @@ export function QuoteForm({
               </div>
 
               <div>
-                <span className="block font-mono-tech text-[11px] uppercase tracking-wider text-[#0B1320] mb-1.5">
-                  06 / Fault / DB Photo (Optional · Max 5 MB)
+                <span className="block text-xs font-semibold text-[#0B1320] mb-1.5">
+                  Fault / DB Photo (Optional · Max 5 MB)
                 </span>
                 {!photoPreviewUrl ? (
                   <label className="flex items-center justify-center gap-2 px-4 py-3 border border-dashed border-[#94A3B8] bg-[#F4F3EF] hover:border-[#07111E] rounded-[2px] cursor-pointer text-xs font-medium text-[#475569] mechanical-transition">

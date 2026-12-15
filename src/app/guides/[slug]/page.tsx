@@ -32,9 +32,9 @@ export default async function GuideDetailPage({ params }: GuidePageProps) {
 
   return (
     <div className="bg-[#F4F3EF]">
-      <section className="bg-[#07111E] blueprint-grid-navy text-white border-b border-white/12 py-12 lg:py-16">
+      <section className="bg-[#07111E] blueprint-grid-navy text-white border-b border-white/12 py-14 lg:py-18">
         <div className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 space-y-4">
-          <nav aria-label="Breadcrumb" className="flex items-center gap-1.5 text-xs font-mono-tech text-slate-400">
+          <nav aria-label="Breadcrumb" className="flex items-center gap-1.5 text-xs text-slate-400">
             <Link href="/" className="hover:text-white">
               Home
             </Link>
@@ -42,22 +42,17 @@ export default async function GuideDetailPage({ params }: GuidePageProps) {
             <Link href="/guides" className="hover:text-white">
               Guides
             </Link>
-            <ChevronRight className="w-3.5 h-3.5" aria-hidden="true" />
-            <span className="text-[#F2B705] truncate">{guide.tag}</span>
           </nav>
 
-          <div className="font-mono-tech text-xs text-[#F2B705]">
-            {guide.tag} · {guide.readTime}
-          </div>
           <h1 className="font-display text-2xl sm:text-4xl font-extrabold leading-tight">
             {guide.title}
           </h1>
-          <p className="text-slate-300 text-sm sm:text-base">{guide.summary}</p>
+          <p className="text-slate-300 text-sm sm:text-base">{guide.readTime}</p>
         </div>
       </section>
 
-      <article className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 py-14 space-y-8">
-        <div className="bg-white border border-[#DCDAD3] rounded-[2px] p-6 sm:p-8 space-y-8 divide-y divide-[#E2E8F0]">
+      <article className="mx-auto max-w-3xl px-4 sm:px-6 lg:px-8 py-16 space-y-8">
+        <div className="bg-white border border-[#DCDAD3] rounded-[4px] p-6 lg:p-8 space-y-8 divide-y divide-[#E2E8F0]">
           {guide.sections.map((section) => (
             <section key={section.heading} className="space-y-3 pt-6 first:pt-0">
               <h2 className="font-display text-xl font-bold text-[#07111E]">
@@ -67,7 +62,7 @@ export default async function GuideDetailPage({ params }: GuidePageProps) {
                 {section.body}
               </p>
               {section.bullets && (
-                <ul className="space-y-2 pt-1 pl-1">
+                <ul className="space-y-2 pt-1">
                   {section.bullets.map((bullet) => (
                     <li
                       key={bullet}
@@ -83,30 +78,24 @@ export default async function GuideDetailPage({ params }: GuidePageProps) {
           ))}
         </div>
 
-        {/* Inline Service CTA */}
-        <div className="bg-[#07111E] text-white rounded-[2px] p-6 sm:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-5">
-          <div className="space-y-1.5">
-            <span className="font-mono-tech text-xs text-[#F2B705] uppercase">
-              NEED ON-SITE HELP IN SALEM?
-            </span>
-            <h2 className="font-display text-xl font-bold">
-              {guide.relatedServiceLabel}
-            </h2>
-            <p className="text-xs sm:text-sm text-slate-300">
-              Speak directly with {BUSINESS.owner} at {BUSINESS.phoneDisplay}.
+        <div className="bg-[#07111E] text-white rounded-[4px] p-6 lg:p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+          <div className="space-y-1">
+            <h2 className="font-display text-xl font-bold">{guide.relatedServiceLabel}</h2>
+            <p className="text-sm text-slate-300">
+              Call {BUSINESS.owner} directly at {BUSINESS.phoneDisplay}.
             </p>
           </div>
           <div className="flex flex-wrap gap-3 shrink-0">
             <Link
               href={`/services/${guide.relatedServiceSlug}`}
-              className="inline-flex items-center gap-1.5 px-4 py-2.5 bg-[#F2B705] hover:bg-[#DDA604] text-[#07111E] text-xs sm:text-sm font-bold rounded-[2px] mechanical-transition"
+              className="inline-flex items-center gap-1.5 px-4 py-2.5 bg-[#F2B705] hover:bg-[#DDA604] text-[#07111E] text-sm font-bold rounded-[4px] mechanical-transition"
             >
-              <span>View Service</span>
+              <span>View service</span>
               <ArrowRight className="w-4 h-4" aria-hidden="true" />
             </Link>
             <a
               href={BUSINESS.phoneHref}
-              className="inline-flex items-center gap-1.5 px-4 py-2.5 border border-white/25 hover:border-[#F2B705] text-white text-xs sm:text-sm font-semibold rounded-[2px] font-mono-tech mechanical-transition"
+              className="inline-flex items-center gap-1.5 px-4 py-2.5 border border-white/25 hover:border-[#F2B705] text-white text-sm font-semibold rounded-[4px] font-mono-tech mechanical-transition"
             >
               <Phone className="w-4 h-4 text-[#F2B705]" aria-hidden="true" />
               <span>Call Now</span>
